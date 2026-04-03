@@ -1,0 +1,775 @@
+{
+  "bank_name": "SpineCAT Physical Function Item Bank",
+  "version": "1.0.0",
+  "description": "50 original spine-specific physical function items for Computer Adaptive Testing. Items use capability-based stems with a 5-point response scale. IRT parameters are simulated (GRM) with seed=42.",
+  "response_scale": {
+    "5": "Without any difficulty",
+    "4": "With a little difficulty",
+    "3": "With some difficulty",
+    "2": "With much difficulty",
+    "1": "Unable to do"
+  },
+  "subdomains": [
+    "Mobility / Lower Extremity",
+    "Self-Care / Daily Activities",
+    "Upper Extremity Function",
+    "Sitting Tolerance",
+    "Standing Tolerance",
+    "Bending / Twisting / Lifting",
+    "Sleep & Positioning",
+    "Positional Sensitivity",
+    "Transitional Movements"
+  ],
+  "items": [
+    {
+      "id": "SC001",
+      "stem": "Are you able to walk continuously on a flat surface for 10 minutes?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.35,
+      "thresholds": [-3.12, -2.18, -1.05, 0.14]
+    },
+    {
+      "id": "SC002",
+      "stem": "Are you able to walk two blocks on an uneven sidewalk?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.51,
+      "thresholds": [-2.85, -1.92, -0.88, 0.08]
+    },
+    {
+      "id": "SC003",
+      "stem": "Are you able to walk up a flight of stairs without using the handrail?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.78,
+      "thresholds": [-1.82, -0.91, 0.15, 1.08]
+    },
+    {
+      "id": "SC004",
+      "stem": "Are you able to step over a curb without holding onto anything?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.62,
+      "thresholds": [-2.10, -1.15, 0.02, 0.95]
+    },
+    {
+      "id": "SC005",
+      "stem": "Are you able to walk half a mile without stopping to rest?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.89,
+      "thresholds": [-1.95, -0.82, 0.08, 1.12]
+    },
+    {
+      "id": "SC006",
+      "stem": "Are you able to climb two flights of stairs at a normal pace?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.15,
+      "thresholds": [-1.18, 0.05, 0.92, 2.15]
+    },
+    {
+      "id": "SC007",
+      "stem": "Are you able to walk on a hilly trail for 20 minutes?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.02,
+      "thresholds": [-0.88, 0.12, 1.08, 2.05]
+    },
+    {
+      "id": "SC008",
+      "stem": "Are you able to walk briskly enough to keep up with someone in a hurry?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.28,
+      "thresholds": [-0.95, 0.18, 1.15, 1.95]
+    },
+    {
+      "id": "SC009",
+      "stem": "Are you able to walk a full mile at a steady pace on flat ground?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.42,
+      "thresholds": [0.05, 0.92, 2.08, 3.15]
+    },
+    {
+      "id": "SC010",
+      "stem": "Are you able to jog a short distance such as across a parking lot?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.65,
+      "thresholds": [0.18, 1.12, 2.15, 3.08]
+    },
+    {
+      "id": "SC011",
+      "stem": "Are you able to go down a flight of stairs step over step without pausing?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.22,
+      "thresholds": [-2.95, -1.85, -0.92, 0.05]
+    },
+    {
+      "id": "SC012",
+      "stem": "Are you able to walk through a large grocery store while pushing a cart?",
+      "subdomain": "Mobility / Lower Extremity",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.72,
+      "thresholds": [-2.05, -1.08, 0.05, 1.02]
+    },
+    {
+      "id": "SC013",
+      "stem": "Are you able to put on your socks and shoes while seated?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.45,
+      "thresholds": [-3.05, -2.08, -0.95, 0.12]
+    },
+    {
+      "id": "SC014",
+      "stem": "Are you able to shower and dry yourself off completely?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.18,
+      "thresholds": [-3.18, -2.12, -1.08, -0.05]
+    },
+    {
+      "id": "SC015",
+      "stem": "Are you able to do light household chores such as wiping counters or loading a dishwasher?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.68,
+      "thresholds": [-1.88, -0.95, 0.12, 1.05]
+    },
+    {
+      "id": "SC016",
+      "stem": "Are you able to prepare a simple meal while standing at the kitchen counter?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.55,
+      "thresholds": [-2.12, -1.05, 0.08, 0.92]
+    },
+    {
+      "id": "SC017",
+      "stem": "Are you able to carry a bag of groceries from the car into your home?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.05,
+      "thresholds": [-0.92, 0.15, 1.05, 2.12]
+    },
+    {
+      "id": "SC018",
+      "stem": "Are you able to vacuum an entire room or mop a floor?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.92,
+      "thresholds": [-1.05, 0.08, 1.12, 2.05]
+    },
+    {
+      "id": "SC019",
+      "stem": "Are you able to do heavier household tasks such as changing bed sheets or scrubbing a bathtub?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.18,
+      "thresholds": [-0.08, 0.95, 1.92, 3.05]
+    },
+    {
+      "id": "SC020",
+      "stem": "Are you able to carry a full laundry basket up or down a flight of stairs?",
+      "subdomain": "Self-Care / Daily Activities",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.52,
+      "thresholds": [0.12, 1.08, 2.05, 3.12]
+    },
+    {
+      "id": "SC021",
+      "stem": "Are you able to reach up to a shelf at head height with both hands?",
+      "subdomain": "Upper Extremity Function",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.28,
+      "thresholds": [-2.92, -1.95, -1.02, 0.08]
+    },
+    {
+      "id": "SC022",
+      "stem": "Are you able to hold and use a phone or tablet at chest level for several minutes?",
+      "subdomain": "Upper Extremity Function",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.58,
+      "thresholds": [-2.05, -1.12, 0.02, 0.95]
+    },
+    {
+      "id": "SC023",
+      "stem": "Are you able to reach overhead to place an object on a high shelf?",
+      "subdomain": "Upper Extremity Function",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.08,
+      "thresholds": [-0.85, 0.12, 1.08, 2.08]
+    },
+    {
+      "id": "SC024",
+      "stem": "Are you able to look over your shoulder by turning your head and upper body fully to one side?",
+      "subdomain": "Upper Extremity Function",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.95,
+      "thresholds": [-1.08, 0.08, 0.95, 2.12]
+    },
+    {
+      "id": "SC025",
+      "stem": "Are you able to carry a heavy object such as a toolbox with one arm at your side?",
+      "subdomain": "Upper Extremity Function",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.38,
+      "thresholds": [0.08, 1.05, 2.12, 3.02]
+    },
+    {
+      "id": "SC026",
+      "stem": "Are you able to sit in a firm chair for 15 minutes?",
+      "subdomain": "Sitting Tolerance",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.42,
+      "thresholds": [-3.08, -2.15, -1.08, 0.05]
+    },
+    {
+      "id": "SC027",
+      "stem": "Are you able to sit through a 30-minute meal at a table?",
+      "subdomain": "Sitting Tolerance",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.72,
+      "thresholds": [-1.92, -0.88, 0.12, 1.08]
+    },
+    {
+      "id": "SC028",
+      "stem": "Are you able to sit at a desk and work on a computer for one hour?",
+      "subdomain": "Sitting Tolerance",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.12,
+      "thresholds": [-0.92, 0.15, 1.05, 2.08]
+    },
+    {
+      "id": "SC029",
+      "stem": "Are you able to sit as a passenger on a car ride lasting two hours?",
+      "subdomain": "Sitting Tolerance",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.48,
+      "thresholds": [0.08, 1.02, 2.08, 3.12]
+    },
+    {
+      "id": "SC030",
+      "stem": "Are you able to sit through a long event such as a movie or lecture without having to stand up?",
+      "subdomain": "Sitting Tolerance",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.55,
+      "thresholds": [0.15, 1.08, 2.15, 3.08]
+    },
+    {
+      "id": "SC031",
+      "stem": "Are you able to stand in one place for 10 minutes such as waiting in line?",
+      "subdomain": "Standing Tolerance",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.32,
+      "thresholds": [-2.88, -1.92, -0.95, 0.12]
+    },
+    {
+      "id": "SC032",
+      "stem": "Are you able to stand long enough to brush your teeth and wash your face at the sink?",
+      "subdomain": "Standing Tolerance",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.08,
+      "thresholds": [-3.15, -2.08, -1.12, -0.08]
+    },
+    {
+      "id": "SC033",
+      "stem": "Are you able to stand at a counter and prepare food for 20 minutes?",
+      "subdomain": "Standing Tolerance",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.65,
+      "thresholds": [-1.85, -0.92, 0.15, 1.05]
+    },
+    {
+      "id": "SC034",
+      "stem": "Are you able to stand and do light yard work such as watering plants for 30 minutes?",
+      "subdomain": "Standing Tolerance",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.18,
+      "thresholds": [-0.85, 0.18, 1.12, 2.08]
+    },
+    {
+      "id": "SC035",
+      "stem": "Are you able to remain standing at a social gathering for one hour or more?",
+      "subdomain": "Standing Tolerance",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.45,
+      "thresholds": [0.12, 1.08, 2.12, 3.05]
+    },
+    {
+      "id": "SC036",
+      "stem": "Are you able to bend forward at the waist to pick up a light object from the floor?",
+      "subdomain": "Bending / Twisting / Lifting",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.48,
+      "thresholds": [-2.92, -1.88, -0.85, 0.18]
+    },
+    {
+      "id": "SC037",
+      "stem": "Are you able to twist your trunk to reach something on the seat behind you in a car?",
+      "subdomain": "Bending / Twisting / Lifting",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.75,
+      "thresholds": [-1.88, -0.85, 0.18, 1.12]
+    },
+    {
+      "id": "SC038",
+      "stem": "Are you able to lift a moderately heavy object such as a full suitcase off the floor?",
+      "subdomain": "Bending / Twisting / Lifting",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.22,
+      "thresholds": [-0.82, 0.18, 1.08, 2.15]
+    },
+    {
+      "id": "SC039",
+      "stem": "Are you able to bend down and tie your shoes while standing?",
+      "subdomain": "Bending / Twisting / Lifting",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.35,
+      "thresholds": [-1.02, 0.08, 1.02, 1.95]
+    },
+    {
+      "id": "SC040",
+      "stem": "Are you able to shovel snow or dig in a garden for 15 minutes?",
+      "subdomain": "Bending / Twisting / Lifting",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.58,
+      "thresholds": [0.05, 1.12, 2.08, 3.18]
+    },
+    {
+      "id": "SC041",
+      "stem": "Are you able to find a comfortable sleeping position without prolonged difficulty?",
+      "subdomain": "Sleep & Positioning",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.38,
+      "thresholds": [-2.85, -1.82, -0.88, 0.15]
+    },
+    {
+      "id": "SC042",
+      "stem": "Are you able to sleep through the night without waking due to back or neck discomfort?",
+      "subdomain": "Sleep & Positioning",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.82,
+      "thresholds": [-1.95, -0.92, 0.08, 1.05]
+    },
+    {
+      "id": "SC043",
+      "stem": "Are you able to lie flat on your back for 30 minutes without needing to change position?",
+      "subdomain": "Sleep & Positioning",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.10,
+      "thresholds": [-0.92, 0.12, 1.05, 2.12]
+    },
+    {
+      "id": "SC044",
+      "stem": "Are you able to sit in a reclined position such as in a recliner for 20 minutes?",
+      "subdomain": "Positional Sensitivity",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.25,
+      "thresholds": [-2.88, -1.85, -0.92, 0.12]
+    },
+    {
+      "id": "SC045",
+      "stem": "Are you able to lean forward over a sink to wash your face without increasing symptoms?",
+      "subdomain": "Positional Sensitivity",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.68,
+      "thresholds": [-1.82, -0.88, 0.15, 1.08]
+    },
+    {
+      "id": "SC046",
+      "stem": "Are you able to arch your back slightly while standing without a significant increase in pain?",
+      "subdomain": "Positional Sensitivity",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.05,
+      "thresholds": [-0.88, 0.15, 1.08, 2.05]
+    },
+    {
+      "id": "SC047",
+      "stem": "Are you able to stand up from a low sofa without using your arms for support?",
+      "subdomain": "Transitional Movements",
+      "difficulty_tier": "moderate",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.78,
+      "thresholds": [-1.85, -0.82, 0.15, 1.12]
+    },
+    {
+      "id": "SC048",
+      "stem": "Are you able to roll from your back to your side while lying in bed?",
+      "subdomain": "Transitional Movements",
+      "difficulty_tier": "easy",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 2.15,
+      "thresholds": [-3.08, -2.05, -1.08, 0.02]
+    },
+    {
+      "id": "SC049",
+      "stem": "Are you able to get in and out of a standard car without assistance?",
+      "subdomain": "Transitional Movements",
+      "difficulty_tier": "hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.12,
+      "thresholds": [-0.95, 0.08, 1.05, 2.08]
+    },
+    {
+      "id": "SC050",
+      "stem": "Are you able to get up from the floor to a standing position without holding onto furniture?",
+      "subdomain": "Transitional Movements",
+      "difficulty_tier": "very_hard",
+      "response_options": {
+        "5": "Without any difficulty",
+        "4": "With a little difficulty",
+        "3": "With some difficulty",
+        "2": "With much difficulty",
+        "1": "Unable to do"
+      },
+      "a": 3.62,
+      "thresholds": [0.08, 1.05, 2.08, 3.15]
+    }
+  ]
+}

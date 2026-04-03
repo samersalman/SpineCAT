@@ -1,0 +1,16 @@
+[project]
+name = "spinecat"
+version = "0.1.0"
+description = "SpineCAT — Spine-specific Computer Adaptive Test"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
